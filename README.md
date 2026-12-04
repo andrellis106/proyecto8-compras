@@ -84,11 +84,3 @@ docker run -it -p 8888:8888 -p 4040:4040 -v ${PWD}:/home/jovyan/work jupyter/pys
 
 ---
 
-## 📁 Archivos del repositorio
-
-```
-proyecto8-compras/
-├── proyecto8_compras.ipynb   # Notebook con todo el proyecto
-├── README.md
-└── .gitignore                # Excluye DATOS/, ENTRADA/, CHECKPOINT/
-```

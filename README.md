@@ -9,7 +9,7 @@ Proyecto aplicado del módulo de **Apache Spark** (Big Data). Analiza unos 4 mil
 ## 📂 Dataset
 
 - **Archivo:** `purchases.txt.gz` (37 MB comprimido, ~4.1 millones de líneas)
-- **Origen:** repositorio [josepgarcia/datos](https://github.com/josepgarcia/datos)
+
 - **Formato:** texto separado por tabulador, sin cabecera, 6 campos:
 
 | Campo | Ejemplo |
